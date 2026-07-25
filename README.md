@@ -2,9 +2,14 @@
 
 Computer Engineering student focused on embedded systems, firmware, hardware-software integration, vehicle electronics, and reliable engineering systems.
 
-I am especially interested in systems where hardware decisions, firmware behavior, and real-world constraints meet: microcontrollers, CAN communication, PCB design, vehicle electronics, controls, and test/validation.
+I am especially interested in systems where hardware decisions, firmware behavior, and real-world constraints meet: microcontrollers, CAN communication, PCB design, vehicle electronics, controls, validation, and embedded C/C++ systems.
 
 ## Featured Projects
+
+### [C++ CAN Telemetry Decoder and Fault Analyzer](https://github.com/Jnwaneli/cpp-can-telemetry-decoder)
+C++17 telemetry decoder and fault analyzer for simulated, logged, and STM32-generated CAN frames. Supports 4 standard CAN message IDs with 8-byte payloads, little-endian decoding, bit-masked status flags, dispatcher-based routing, dropped-counter detection, possible stuck-sensor warnings, and structured fault summaries. Integrated with an STM32 FreeRTOS CAN sender using 4 RTOS tasks, a queue, mutex-protected shared telemetry, 100 ms periodic CAN transmission, an SN65HVD230 transceiver, and a 500 kbps Waveshare USB-CAN capture workflow.
+
+**Tools/skills:** C++17, STM32, FreeRTOS, CAN bus, FDCAN, SN65HVD230, Waveshare USB-CAN, embedded systems, byte-level parsing, fault analysis
 
 ### [STM32 CAN Telemetry Node](https://github.com/Jnwaneli/stm32-can-telemetry-node)
 Custom STM32F103-based CAN telemetry PCB for vehicle sensor acquisition, ADC input handling, and CAN communication. Includes Altium PCB design, DRC-clean layout, manufacturing outputs, STM32CubeMX/CubeIDE starter firmware, and CAN message map.
@@ -28,12 +33,12 @@ Active op-amp band-stop filter project with LTspice simulation, cutoff calculati
 
 ## Technical Focus
 
-Embedded systems | STM32 | CAN bus | C/C++ | PCB design | Altium Designer | MATLAB/Simulink | LTspice | Python/Linux | Hardware debugging
+Embedded systems | STM32 | CAN bus | C/C++ | FreeRTOS | FDCAN | PCB design | Altium Designer | MATLAB/Simulink | LTspice | Python/Linux | Hardware debugging
 
 ## Current Direction
 
 - Building deeper C/C++ and embedded-systems experience
-- Expanding CAN telemetry and firmware-focused portfolio work
+- Expanding CAN telemetry, FreeRTOS, and firmware-focused portfolio work
 - Preparing for graduate study in Computer/Electrical Engineering with a focus on embedded systems, firmware, and hardware-software integration
 
 ## Contact
