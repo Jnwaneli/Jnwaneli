@@ -15,6 +15,9 @@ C++17 telemetry pipeline for logged and live STM32-generated CAN frames, includi
 ### [Formula SAE Electrical Systems Portfolio](https://github.com/Jnwaneli/fsae-electrical-systems-portfolio)
 Selected electrical integration work from ORU Formula SAE, including an Arduino-controlled paddle shifter, ignition-system troubleshooting, vehicle wiring, relay logic, shutdown circuits, and technical documentation.
 
+### [Deep Mixture Density Networks for Wireless Channel Modeling](https://github.com/Jnwaneli/research-work)
+Research on distance-range compression and robustness in deep mixture density networks for synthetic Nakagami-m wireless-channel modeling. The compressed 297–303 m configuration reduced observed training time from approximately 22 minutes to 2 minutes per run while achieving an aggregate Overlapped Area of 0.982 versus 0.971 for the full 10–300 m baseline.
+
 ## Additional Projects
 
 - [Control Systems Phase-Lead Compensator](https://github.com/Jnwaneli/control-systems-phase-lead-compensator) — MATLAB, Simulink, analog implementation, and oscilloscope verification.
@@ -22,7 +25,7 @@ Selected electrical integration work from ORU Formula SAE, including an Arduino-
 
 ## Technical Focus
 
-Embedded C/C++ · STM32 · FreeRTOS · CAN/FDCAN · PCB design · Altium Designer · Digital electronics · Python · Linux · MATLAB/Simulink · Hardware debugging
+Embedded C/C++ · STM32 · FreeRTOS · CAN/FDCAN · PCB design · Altium Designer · Digital electronics · Python · TensorFlow · Linux · SLURM · HPC · MATLAB/Simulink · Hardware debugging
 
 Open to engineering internship opportunities across the United States and willing to relocate.
 
