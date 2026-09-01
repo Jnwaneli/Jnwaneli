@@ -16,7 +16,12 @@ C++17 telemetry pipeline for logged and live STM32-generated CAN frames, includi
 Selected electrical integration work from ORU Formula SAE, including an Arduino-controlled paddle shifter, ignition-system troubleshooting, vehicle wiring, relay logic, shutdown circuits, and technical documentation.
 
 ### [Deep Mixture Density Networks for Wireless Channel Modeling](https://github.com/Jnwaneli/research-work)
-Research on distance-range compression and robustness in deep mixture density networks for synthetic Nakagami-m wireless-channel modeling. The compressed 297–303 m configuration reduced observed training time from approximately 22 minutes to 2 minutes per run while achieving an aggregate Overlapped Area of 0.982 versus 0.971 for the full 10–300 m baseline.
+First-author research on distance-range compression and robustness in deep mixture density networks for synthetic Nakagami-m wireless-channel modeling. The compressed 297–303 m configuration reduced observed training time from approximately 22 minutes to 2 minutes per run while achieving an aggregate Overlapped Area of 0.982 versus 0.971 for the full 10–300 m baseline.
+
+## Research Papers
+
+- **First author — Submitted:** [Enhancing Efficiency and Robustness of Deep Mixture Density Networks for Wireless Channel Modeling](https://vtc2027spring.trackchair.com/paper/60753) — Student paper; oral presentation requested.
+- **Third author — Submitted:** [Hybrid PQC-MDN for Stochastic Wireless Channel Modeling: A One-Qubit Feasibility Study](https://vtc2027spring.trackchair.com/paper/22346) — Regular paper; oral presentation requested.
 
 ## Additional Projects
 
