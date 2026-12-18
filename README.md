@@ -1,6 +1,6 @@
 # Joshua Nwaneli
 
-Computer Engineering undergraduate building embedded systems, firmware, digital hardware, and hardware/software integration projects.
+B.S. Computer Engineering graduate from Oral Roberts University (December 2026, GPA 3.86) and incoming M.S. Computer Engineering student at Virginia Tech (Spring 2027). I build embedded systems, firmware, digital hardware, and hardware/software integration projects.
 
 My work spans STM32 and FreeRTOS development, CAN telemetry, PCB design, C++ engineering tools, Formula SAE electrical integration, and applied machine-learning research.
 
